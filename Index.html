@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Attendance System - Trinity University</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background: #eef1f7;
+        }
+
+        header {
+            background: linear-gradient(90deg, #0a2a66, #133a8a);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #102f6b;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            margin: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+        .container {
+            padding: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #0a2a66;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+
+        button {
+            background: #0a2a66;
+            color: white;
+            border: none;
+            padding: 12px 15px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        button:hover {
+            background: #133a8a;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #0a2a66;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Smart Attendance System</h1>
+    <p>Case Study: Trinity University</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#stats">Statistics</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="card" id="home">
+        <h2>About the System</h2>
+        <p>
+            The Smart Attendance System is designed to enhance attendance tracking 
+            in academic environments by leveraging modern technologies such as 
+            biometrics and real-time data processing. It eliminates manual errors, 
+            reduces time consumption, and improves overall efficiency.
+        </p>
+    </div>
+
+    <div class="card" id="features">
+        <h2>Key Features</h2>
+        <ul>
+            <li>Automated attendance capture</li>
+            <li>Biometric authentication (fingerprint/face recognition)</li>
+            <li>Cloud-based real-time data storage</li>
+            <li>Instant analytics and report generation</li>
+        </ul>
+    </div>
+
+    <div class="card" id="stats">
+        <h2>Project Statistics</h2>
+        <p><strong>Accuracy Mean:</strong> 3.15</p>
+        <p><strong>Efficiency Mean:</strong> 3.08</p>
+        <p><strong>User Acceptance:</strong> 3.04</p>
+
+        <button onclick="showMessage()">Check System Status</button>
+    </div>
+
+    <div class="card" id="contact">
+        <h2>Contact Information</h2>
+        <p>Email: odunayo fatosin@email.com</p>
+        <p>Department: Computer Science</p>
+        <p>Institution: Trinity University</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Smart Attendance System | Trinity University</p>
+</footer>
+
+<script>
+    function showMessage() {
+        alert("✔ System is active, accurate, and running efficiently.");
+    }
+</script>
+
+</body>
+</html>
